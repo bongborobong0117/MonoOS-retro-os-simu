@@ -17,4 +17,4 @@ Claude로 제작한 가상의 OS 시뮬레이터입니다. 초기 매킨토시�
 ## 참고
 우클릭은 쓸 수 없습니다.
 ## 링크
-[클릭하세요](bongborobong0117.github.io/MonoOS-retro-os-simu/)
+[클릭하세요](https://bongborobong0117.github.io/MonoOS-retro-os-simu/)
