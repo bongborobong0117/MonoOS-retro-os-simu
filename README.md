@@ -1,4 +1,5 @@
 # MonoOS-retro-os-simu
+![스크린샷](./screenshot.png)
 ## 설명
 Claude로 제작한 가상의 OS 시뮬레이터입니다. 초기 매킨토시에 들어간 SYSTEM에서 많은 영향을 받은 것 같네요.
 ## 앱
